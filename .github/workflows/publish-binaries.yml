@@ -1,0 +1,61 @@
+name: Publish binary episode files
+
+# Decodes base64 files uploaded to _incoming/<date>/ and commits the real
+# binary files (MP3, PDF) into episodes/<date>/. The GitHub connector can only
+# write text, so binaries travel as base64 text and are rebuilt here.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_incoming/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-binaries
+  cancel-in-progress: false
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 uploads
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          changed=0
+          for dir in _incoming/*/; do
+            date=$(basename "$dir")
+            mkdir -p "episodes/$date"
+            # single-file uploads: NAME.b64
+            for f in "$dir"*.b64; do
+              out="episodes/$date/$(basename "$f" .b64)"
+              base64 -d "$f" > "$out"
+              echo "decoded $f -> $out ($(stat -c%s "$out") bytes)"
+              changed=1
+            done
+            # split uploads: NAME.b64.part00, NAME.b64.part01, ...
+            for p in "$dir"*.b64.part00; do
+              base=$(basename "$p" .b64.part00)
+              out="episodes/$date/$base"
+              cat "$dir$base".b64.part* | base64 -d > "$out"
+              echo "decoded parts of $base -> $out ($(stat -c%s "$out") bytes)"
+              changed=1
+            done
+          done
+          rm -rf _incoming
+      - name: Commit decoded files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Publish decoded binary episode files [skip ci]"
+            git push
+          fi
