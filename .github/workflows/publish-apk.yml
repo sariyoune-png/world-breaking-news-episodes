@@ -77,7 +77,7 @@ jobs:
               --title "World Breaking News app ${TAG}" \
               --notes "Android app World Breaking News ${TAG} (package com.younes.worldbreakingnews).
 
-Direct download: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${{ inputs.asset_name }}"
+          Direct download: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${{ inputs.asset_name }}"
           fi
           gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets \
             --jq '.assets[] | "\(.name) \(.size) \(.url)"'
