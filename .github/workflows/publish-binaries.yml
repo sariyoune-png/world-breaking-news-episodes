@@ -4,11 +4,9 @@ name: Publish binary episode files
 # binary files (MP3, PDF) into episodes/<date>/. The GitHub connector can only
 # write text, so binaries travel as base64 text and are rebuilt here.
 
+# Run manually (workflow_dispatch) only, AFTER every base64 part has been
+# uploaded. A push trigger would decode a half-uploaded, split audio file.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "_incoming/**"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +26,17 @@ jobs:
           set -euo pipefail
           shopt -s nullglob
           changed=0
+          if [ ! -d _incoming ]; then echo "no _incoming folder; nothing to do"; exit 0; fi
           for dir in _incoming/*/; do
+            # safety: refuse to decode a split upload whose parts are not contiguous
+            for p in "$dir"*.b64.part00; do
+              base=$(basename "$p" .b64.part00)
+              n=$(ls "$dir$base".b64.part* | wc -l)
+              last=$(ls "$dir$base".b64.part* | sort | tail -1)
+              if [ "$last" != "$dir$base.b64.part$(printf %02d $((n-1)))" ]; then
+                echo "::error::missing part for $base"; exit 1
+              fi
+            done
             date=$(basename "$dir")
             mkdir -p "episodes/$date"
             # single-file uploads: NAME.b64
