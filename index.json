@@ -1,0 +1,42 @@
+{
+  "updated": "2026-12-10T19:53:17Z",
+  "episodes": [
+    {
+      "date": "2026-12-10",
+      "title": "World Breaking News – 10 December 2026",
+      "word_of_day": "postpone",
+      "headlines": [
+        {
+          "category": "Politics & Diplomacy",
+          "title": "Ukraine peace talks continue, but a visit to Paris is postponed",
+          "summary": "Officials from Ukraine, the United States and Europe held a video meeting on Wednesday. They talked about the peace talks and about security guarantees for Ukraine. However, the visit of President Zelensky to Paris, planned for Thursday, is postponed. It is now expected on 16 December.",
+          "source_url": "https://www.investing.com/news/world-news/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees-5077304"
+        },
+        {
+          "category": "Economy",
+          "title": "The US central bank raises interest rates again",
+          "summary": "The Federal Reserve raised its interest rate by a quarter of a percentage point to 4%–4.25%. It also said more rises are likely in 2027. The goal is to bring down inflation, which is high because energy prices are high.",
+          "source_url": "https://www.aa.com.tr/en/economy/global-markets-trade-mixed-after-fed-hikes-rates-signals-further-tightening-in-2027/4154108"
+        },
+        {
+          "category": "Environment",
+          "title": "A new report shows fast change in the Arctic",
+          "summary": "Scientists say 2026 was the sixth warmest year in the Arctic since 1900. Sea ice reached a record low maximum for the second year in a row. The report also describes more wildfires and more acidic water in the Pacific Arctic.",
+          "source_url": "https://news.agu.org/press-release/the-arctic-is-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic/"
+        },
+        {
+          "category": "Sport",
+          "title": "Brazil prepares to host the 2027 Women's World Cup",
+          "summary": "FIFA says more than 500,000 tickets were sold in the first 24 hours. The official draw is on Friday 11 December. The tournament starts on 24 June 2027 and is the first Women's World Cup in South America.",
+          "source_url": "https://apnews.com/article/brazil-soccer-girls-womens-world-cup-draw-28cb534428bbe66f100b00507fd276c0"
+        }
+      ],
+      "files": {
+        "script_a": "episodes/2026-12-10/script_A.md",
+        "script_b": "episodes/2026-12-10/script_B.txt",
+        "audio": "episodes/2026-12-10/World_Breaking_News_Audio.mp3",
+        "worksheet": "episodes/2026-12-10/World_Breaking_News_Worksheet.pdf"
+      }
+    }
+  ]
+}
