@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-10",
+  "level": "A2-B1",
+  "word_of_day": {
+    "word": "postpone",
+    "definition": "to move an event to a later time",
+    "french": "reporter, repousser",
+    "example": "The meeting is postponed until Monday."
+  },
+  "vocabulary": [
+    {
+      "word": "postpone",
+      "definition": "to move an event to a later time",
+      "french": "reporter, repousser",
+      "example": "The meeting is postponed until Monday.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "talks",
+      "definition": "formal discussions between groups or countries",
+      "french": "pourparlers, négociations",
+      "example": "The peace talks continue this week.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "security guarantee",
+      "definition": "a promise to protect a country",
+      "french": "garantie de sécurité",
+      "example": "Ukraine wants a security guarantee in writing.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "interest rate",
+      "definition": "the price of borrowing money",
+      "french": "taux d'intérêt",
+      "example": "The interest rate is now 4%.",
+      "category": "Economy"
+    },
+    {
+      "word": "inflation",
+      "definition": "a general rise in prices over time",
+      "french": "l'inflation",
+      "example": "Inflation makes food more expensive.",
+      "category": "Economy"
+    },
+    {
+      "word": "central bank",
+      "definition": "the main bank that controls money in a country",
+      "french": "banque centrale",
+      "example": "The central bank raised its rate.",
+      "category": "Economy"
+    },
+    {
+      "word": "raise",
+      "definition": "to make something higher",
+      "french": "augmenter, relever",
+      "example": "The bank raised the rate by 0.25%.",
+      "category": "Economy"
+    },
+    {
+      "word": "borrow",
+      "definition": "to take money and pay it back later",
+      "french": "emprunter",
+      "example": "Families borrow money to buy a house.",
+      "category": "Economy"
+    },
+    {
+      "word": "sea ice",
+      "definition": "frozen water on the sea",
+      "french": "la banquise, glace de mer",
+      "example": "Sea ice is melting in the Arctic.",
+      "category": "Environment"
+    },
+    {
+      "word": "wildfire",
+      "definition": "a big fire in nature",
+      "french": "feu de forêt, incendie",
+      "example": "A wildfire burned the forest.",
+      "category": "Environment"
+    },
+    {
+      "word": "acidic",
+      "definition": "containing acid; with a low pH",
+      "french": "acide",
+      "example": "Acidic water is bad for crabs.",
+      "category": "Environment"
+    },
+    {
+      "word": "record low",
+      "definition": "the lowest level ever measured",
+      "french": "niveau historiquement bas",
+      "example": "Sea ice reached a record low.",
+      "category": "Environment"
+    },
+    {
+      "word": "host",
+      "definition": "to organise an event in your country",
+      "french": "accueillir, organiser",
+      "example": "Brazil will host the World Cup.",
+      "category": "Sport"
+    },
+    {
+      "word": "draw",
+      "definition": "an event that decides which teams play together",
+      "french": "le tirage au sort",
+      "example": "The draw is on Friday.",
+      "category": "Sport"
+    },
+    {
+      "word": "prejudice",
+      "definition": "a negative opinion without good reasons",
+      "french": "les préjugés",
+      "example": "Prejudice against women's football is smaller today.",
+      "category": "Sport"
+    }
+  ],
+  "comprehension": [
+    {
+      "type": "mcq",
+      "question": "What happened to the visit of President Zelensky to Paris?",
+      "options": [
+        "a) It happened on Thursday.",
+        "b) It is postponed.",
+        "c) It was cancelled for ever."
+      ],
+      "answer_index": 1,
+      "explanation": "In the show, the French presidency announced that President Zelensky's visit to Paris is postponed."
+    },
+    {
+      "type": "true_false",
+      "question": "True or False? The US Federal Reserve lowered its interest rate on Wednesday.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "In the show, the Federal Reserve raised its interest rate by a quarter of a percentage point to 4%–4.25%."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the main reason for higher interest rates?",
+      "options": [
+        "a) Inflation",
+        "b) The weather",
+        "c) A new football tournament"
+      ],
+      "answer_index": 0,
+      "explanation": "The show explains that central banks are raising interest rates to bring inflation down."
+    },
+    {
+      "type": "mcq",
+      "question": "According to the Arctic report, what happened to sea ice in March?",
+      "options": [
+        "a) It reached a record high.",
+        "b) It reached a record low maximum for the second year in a row.",
+        "c) It did not change."
+      ],
+      "answer_index": 1,
+      "explanation": "The show says that in March the sea ice reached a record low maximum for the second year in a row."
+    },
+    {
+      "type": "true_false",
+      "question": "True or False? More than 500,000 tickets for the 2027 Women's World Cup were sold in the first 24 hours.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "According to FIFA in the show, more than 500,000 tickets were sold in the first 24 hours."
+    }
+  ],
+  "gap_fill": {
+    "word_bank": [
+      "postpone",
+      "inflation",
+      "interest rate",
+      "wildfire",
+      "host",
+      "prejudice",
+      "sea ice",
+      "talks"
+    ],
+    "sentences": [
+      {
+        "text": "The president's visit is ____ until next week.",
+        "answer": "postponed",
+        "accepted": [
+          "postponed"
+        ]
+      },
+      {
+        "text": "Ukraine, the US and Europe are having peace ____ every week.",
+        "answer": "talks",
+        "accepted": [
+          "talks"
+        ]
+      },
+      {
+        "text": "A higher ____ makes loans more expensive.",
+        "answer": "interest rate",
+        "accepted": [
+          "interest rate"
+        ]
+      },
+      {
+        "text": "____ means that prices go up over time.",
+        "answer": "Inflation",
+        "accepted": [
+          "inflation"
+        ]
+      },
+      {
+        "text": "A ____ is a big fire in nature.",
+        "answer": "wildfire",
+        "accepted": [
+          "wildfire"
+        ]
+      },
+      {
+        "text": "In March, the ____ in the Arctic reached a record low.",
+        "answer": "sea ice",
+        "accepted": [
+          "sea ice"
+        ]
+      },
+      {
+        "text": "Brazil will ____ the Women's World Cup in 2027.",
+        "answer": "host",
+        "accepted": [
+          "host"
+        ]
+      },
+      {
+        "text": "Many people say that ____ against women's football is smaller today.",
+        "answer": "prejudice",
+        "accepted": [
+          "prejudice"
+        ]
+      }
+    ]
+  }
+}

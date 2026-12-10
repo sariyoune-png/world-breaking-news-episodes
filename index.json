@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:53:17Z",
+  "updated": "2026-12-10T20:08:10Z",
   "episodes": [
     {
       "date": "2026-12-10",
@@ -35,7 +35,8 @@
         "script_a": "episodes/2026-12-10/script_A.md",
         "script_b": "episodes/2026-12-10/script_B.txt",
         "audio": "episodes/2026-12-10/World_Breaking_News_Audio.mp3",
-        "worksheet": "episodes/2026-12-10/World_Breaking_News_Worksheet.pdf"
+        "worksheet": "episodes/2026-12-10/World_Breaking_News_Worksheet.pdf",
+        "exercises": "episodes/2026-12-10/exercises.json"
       }
     }
   ]
