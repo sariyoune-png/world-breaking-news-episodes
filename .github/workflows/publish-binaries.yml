@@ -28,6 +28,8 @@ jobs:
           changed=0
           if [ ! -d _incoming ]; then echo "no _incoming folder; nothing to do"; exit 0; fi
           for dir in _incoming/*/; do
+            # the APK staging folder is handled by publish-apk.yml
+            if [ "$(basename "$dir")" = "apk" ]; then continue; fi
             # safety: refuse to decode a split upload whose parts are not contiguous
             for p in "$dir"*.b64.part00; do
               base=$(basename "$p" .b64.part00)
@@ -55,7 +57,10 @@ jobs:
               changed=1
             done
           done
-          rm -rf _incoming
+          for dir in _incoming/*/; do
+            if [ "$(basename "$dir")" = "apk" ]; then continue; fi
+            rm -rf "$dir"
+          done
       - name: Commit decoded files
         run: |
           git config user.name "github-actions[bot]"

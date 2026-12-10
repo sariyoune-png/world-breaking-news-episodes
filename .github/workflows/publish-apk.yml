@@ -1,0 +1,96 @@
+name: Publish APK release
+
+# Rebuilds the Android APK from base64 parts uploaded to _incoming/apk/
+# (the GitHub connector can only write text), checks size + sha256, then
+# creates/updates the GitHub Release and attaches it as WorldBreakingNews.apk.
+# Finally removes _incoming/apk/ from main.
+#
+# Run manually (workflow_dispatch) only, AFTER every base64 part is uploaded.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag"
+        required: true
+        default: "v1.2"
+      asset_name:
+        description: "Asset file name on the release"
+        required: true
+        default: "WorldBreakingNews.apk"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-apk
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reassemble and verify APK
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          dir=_incoming/apk
+          if [ ! -d "$dir" ]; then echo "::error::no $dir folder"; exit 1; fi
+          parts=("$dir"/WorldBreakingNews.apk.b64.part*)
+          n=${#parts[@]}
+          if [ "$n" -eq 0 ]; then echo "::error::no base64 parts"; exit 1; fi
+          last=$(printf '%s\n' "${parts[@]}" | sort | tail -1)
+          expected_last="$dir/WorldBreakingNews.apk.b64.part$(printf %02d $((n-1)))"
+          if [ "$last" != "$expected_last" ]; then
+            echo "::error::missing part (have $n parts, last is $last)"; exit 1
+          fi
+          echo "$n parts found"
+          cat "$dir"/WorldBreakingNews.apk.b64.part* | base64 -d > "/tmp/${{ inputs.asset_name }}"
+          size=$(stat -c%s "/tmp/${{ inputs.asset_name }}")
+          sha=$(sha256sum "/tmp/${{ inputs.asset_name }}" | cut -d' ' -f1)
+          echo "size=$size sha256=$sha"
+          if [ -f "$dir/expected.size" ]; then
+            exp_size=$(tr -d '[:space:]' < "$dir/expected.size")
+            [ "$size" = "$exp_size" ] || { echo "::error::size mismatch: $size != $exp_size"; exit 1; }
+            echo "size OK ($exp_size)"
+          fi
+          if [ -f "$dir/expected.sha256" ]; then
+            exp_sha=$(awk '{print $1}' "$dir/expected.sha256")
+            [ "$sha" = "$exp_sha" ] || { echo "::error::sha256 mismatch: $sha != $exp_sha"; exit 1; }
+            echo "sha256 OK ($exp_sha)"
+          fi
+
+      - name: Create or update release and upload asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          apk="/tmp/${{ inputs.asset_name }}"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$apk" --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" "$apk" --repo "$GITHUB_REPOSITORY" \
+              --target main \
+              --title "World Breaking News app ${TAG}" \
+              --notes "Android app World Breaking News ${TAG} (package com.younes.worldbreakingnews).
+
+Direct download: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${{ inputs.asset_name }}"
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets \
+            --jq '.assets[] | "\(.name) \(.size) \(.url)"'
+
+      - name: Remove _incoming/apk from main
+        run: |
+          set -euo pipefail
+          git rm -r -q --ignore-unmatch _incoming/apk
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -q -m "Remove staged APK base64 parts [skip ci]"
+            git push
+          fi
