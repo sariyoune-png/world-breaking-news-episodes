@@ -1,5 +1,12 @@
 # World Breaking News – Episodes
 
+## 📲 Télécharger l'app
+
+**[Télécharger World Breaking News pour Android (v1.2)](https://github.com/sariyoune-png/world-breaking-news-episodes/releases/latest/download/WorldBreakingNews.apk)**
+
+Ouvrez ce lien dans le navigateur de votre téléphone, puis ouvrez le fichier téléchargé pour l'installer (autorisez l'installation d'applis de sources inconnues si Android le demande).
+Ce lien pointe toujours vers la dernière version publiée.
+
 Daily World Breaking News episodes (A2–B1 English).
 
 The Android app reads the episode list from:
