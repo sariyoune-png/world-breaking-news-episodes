@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-11",
+  "level": "A2-B1",
+  "word_of_day": {
+    "word": "extend",
+    "definition": "to make something longer, often in time",
+    "french": "prolonger",
+    "example": "The US will extend the trade truce with China."
+  },
+  "vocabulary": [
+    {
+      "word": "extend",
+      "definition": "to make something longer, often in time",
+      "french": "prolonger",
+      "example": "The US will extend the trade truce with China.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "truce",
+      "definition": "an agreement to stop fighting for some time",
+      "french": "trêve",
+      "example": "The trade truce ends on 10 January.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "tariff",
+      "definition": "a tax on products from another country",
+      "french": "droit de douane",
+      "example": "A tariff makes imported cars more expensive.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "summit",
+      "definition": "a big meeting of world leaders",
+      "french": "sommet",
+      "example": "The G20 summit is in Miami next week.",
+      "category": "Politics & Diplomacy"
+    },
+    {
+      "word": "inflation",
+      "definition": "a general rise in prices over time",
+      "french": "l'inflation",
+      "example": "Inflation in the US is 3.7%.",
+      "category": "Economy"
+    },
+    {
+      "word": "stock market",
+      "definition": "a place where people buy and sell shares of companies",
+      "french": "la Bourse, le marché boursier",
+      "example": "The stock market fell on Thursday.",
+      "category": "Economy"
+    },
+    {
+      "word": "investor",
+      "definition": "a person who puts money into a company to make more money",
+      "french": "investisseur",
+      "example": "Many investors are worried about high prices.",
+      "category": "Economy"
+    },
+    {
+      "word": "data center",
+      "definition": "a big building full of computers",
+      "french": "centre de données",
+      "example": "The company paused the building of a data center.",
+      "category": "Economy"
+    },
+    {
+      "word": "record",
+      "definition": "the highest or lowest level ever measured",
+      "french": "record",
+      "example": "November was the warmest month on record.",
+      "category": "Environment"
+    },
+    {
+      "word": "global warming",
+      "definition": "the rise in the average temperature of the Earth",
+      "french": "le réchauffement climatique",
+      "example": "We must limit global warming to 1.5 degrees.",
+      "category": "Environment"
+    },
+    {
+      "word": "drought",
+      "definition": "a long time with no rain",
+      "french": "sécheresse",
+      "example": "The drought kills animals and crops.",
+      "category": "Environment"
+    },
+    {
+      "word": "fossil fuels",
+      "definition": "coal, oil and gas, which we burn for energy",
+      "french": "les combustibles fossiles",
+      "example": "Burning fossil fuels warms the planet.",
+      "category": "Environment"
+    },
+    {
+      "word": "play away",
+      "definition": "to play in the other team's stadium",
+      "french": "jouer à l'extérieur",
+      "example": "Real Madrid played away at Arsenal.",
+      "category": "Sport"
+    },
+    {
+      "word": "top scorer",
+      "definition": "the player with the most goals",
+      "french": "meilleur buteur",
+      "example": "Mbappé is the top scorer with eight goals.",
+      "category": "Sport"
+    },
+    {
+      "word": "coach",
+      "definition": "the person who trains and leads a team",
+      "french": "entraîneur",
+      "example": "The coach was very happy after the match.",
+      "category": "Sport"
+    }
+  ],
+  "comprehension": [
+    {
+      "type": "mcq",
+      "question": "What did President Trump say about the trade truce with China?",
+      "options": [
+        "a) The US will end it now.",
+        "b) The US will extend it.",
+        "c) He does not know."
+      ],
+      "answer_index": 1,
+      "explanation": "In the show, President Trump said: We'll extend it, yeah."
+    },
+    {
+      "type": "true_false",
+      "question": "True or False? Trump and Xi Jinping will meet at the G20 summit in Miami next week.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "The show says the two presidents will meet at the G20 summit in Miami, in Florida, next week."
+    },
+    {
+      "type": "mcq",
+      "question": "What was the US inflation rate in November?",
+      "options": [
+        "a) 2%",
+        "b) 3.7%",
+        "c) 7.3%"
+      ],
+      "answer_index": 1,
+      "explanation": "In November, prices in the US were 3.7% higher than one year ago, almost double the 2% target."
+    },
+    {
+      "type": "true_false",
+      "question": "True or False? According to Copernicus, November 2026 was a cold month.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "November 2026 was the first month more than 2°C warmer than before the industrial age, and the warmest month on record."
+    },
+    {
+      "type": "mcq",
+      "question": "How many goals did Kylian Mbappé score against Arsenal?",
+      "options": [
+        "a) One",
+        "b) Two",
+        "c) Four"
+      ],
+      "answer_index": 1,
+      "explanation": "Mbappé scored twice in Real Madrid's 4-2 win at Arsenal."
+    }
+  ],
+  "gap_fill": {
+    "word_bank": [
+      "extend",
+      "truce",
+      "tariff",
+      "inflation",
+      "stock market",
+      "drought",
+      "global warming",
+      "top scorer"
+    ],
+    "sentences": [
+      {
+        "text": "President Trump says the US will ____ the trade truce with China.",
+        "answer": "extend",
+        "accepted": [
+          "extend"
+        ]
+      },
+      {
+        "text": "A ____ is an agreement to stop fighting for some time.",
+        "answer": "truce",
+        "accepted": [
+          "truce"
+        ]
+      },
+      {
+        "text": "A ____ is a tax on products from another country.",
+        "answer": "tariff",
+        "accepted": [
+          "tariff"
+        ]
+      },
+      {
+        "text": "____ in the United States is 3.7%.",
+        "answer": "Inflation",
+        "accepted": [
+          "inflation"
+        ]
+      },
+      {
+        "text": "The ____ in New York fell about three percent on Thursday.",
+        "answer": "stock market",
+        "accepted": [
+          "stock market"
+        ]
+      },
+      {
+        "text": "In Central America, there is a terrible ____ with no rain.",
+        "answer": "drought",
+        "accepted": [
+          "drought"
+        ]
+      },
+      {
+        "text": "The Paris Agreement wants to limit ____ to 1.5 degrees.",
+        "answer": "global warming",
+        "accepted": [
+          "global warming"
+        ]
+      },
+      {
+        "text": "Mbappé is the ____ in the Champions League, with eight goals.",
+        "answer": "top scorer",
+        "accepted": [
+          "top scorer"
+        ]
+      }
+    ]
+  }
+}
