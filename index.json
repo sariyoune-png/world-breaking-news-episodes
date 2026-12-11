@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-10T20:08:10Z",
+  "updated": "2026-12-11T08:26:34Z",
   "episodes": [
+    {
+      "date": "2026-12-11",
+      "title": "World Breaking News – 11 December 2026",
+      "word_of_day": "extend",
+      "headlines": [
+        {
+          "category": "Politics & Diplomacy",
+          "title": "The US will extend its trade truce with China",
+          "summary": "President Donald Trump said on Thursday that the United States will extend its trade truce with China. The truce ends on 10 January and limits new US tariffs on Chinese products. Trump will meet President Xi Jinping at the G20 summit in Miami next week.",
+          "source_url": "https://www.investing.com/news/world-news/trump-says-us-will-extend-trade-truce-with-china-5079752"
+        },
+        {
+          "category": "Economy",
+          "title": "US inflation stays high and stock markets fall",
+          "summary": "Prices in the United States were 3.7% higher in November than one year ago, almost double the 2% target. As a result, investors expect more interest rate rises, and the main New York markets fell about 3%. A paused AI data center project added to the worries.",
+          "source_url": "https://www.afp.com/en/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets"
+        },
+        {
+          "category": "Environment",
+          "title": "November is the first month at more than 2°C of warming",
+          "summary": "The EU's Copernicus service says November 2026 was the first month more than 2°C warmer than before the industrial age. A very strong El Niño and climate change are pushing temperatures up. 2026 will probably be the hottest year on record.",
+          "source_url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+        },
+        {
+          "category": "Sport",
+          "title": "Real Madrid beat Arsenal and reach the Champions League last 16",
+          "summary": "Real Madrid won 4-2 at Arsenal on Wednesday, and Kylian Mbappé scored two goals. Real Madrid are the first team in the last 16, with six wins from six matches. Liverpool lost 2-1 at home to Porto.",
+          "source_url": "https://www.afp.com/en/real-madrid-down-arsenal-reach-champions-league-last-16-liverpool-beaten"
+        }
+      ],
+      "files": {
+        "script_a": "episodes/2026-12-11/script_A.md",
+        "script_b": "episodes/2026-12-11/script_B.txt",
+        "audio": "episodes/2026-12-11/World_Breaking_News_Audio.mp3",
+        "worksheet": "episodes/2026-12-11/World_Breaking_News_Worksheet.pdf",
+        "exercises": "episodes/2026-12-11/exercises.json"
+      }
+    },
     {
       "date": "2026-12-10",
       "title": "World Breaking News – 10 December 2026",
